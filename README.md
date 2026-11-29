@@ -41,9 +41,69 @@ Team project: an interactive sales dashboard on Express 5 and SQLite, with amCha
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,nextjs,react,tailwind,sqlite,mongodb,cpp,py,git&perline=13&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,nextjs,react,tailwind,sqlite,mongodb,cpp,py,git&perline=13&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,nextjs,react,tailwind,sqlite,mongodb,cpp,py,git&perline=13" alt="TypeScript, JavaScript, Node.js, Express, NestJS, Next.js, React, Tailwind CSS, SQLite, MongoDB, C++, Python, Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/ts-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/ts-light.svg" />
+    <img src="assets/icons/ts-dark.svg" alt="TypeScript" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/js-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/js-light.svg" />
+    <img src="assets/icons/js-dark.svg" alt="JavaScript" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nodejs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/nodejs-light.svg" />
+    <img src="assets/icons/nodejs-dark.svg" alt="Node.js" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/express-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/express-light.svg" />
+    <img src="assets/icons/express-dark.svg" alt="Express" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nestjs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/nestjs-light.svg" />
+    <img src="assets/icons/nestjs-dark.svg" alt="NestJS" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/nextjs-light.svg" />
+    <img src="assets/icons/nextjs-dark.svg" alt="Next.js" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/react-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/react-light.svg" />
+    <img src="assets/icons/react-dark.svg" alt="React" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/tailwind-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/tailwind-light.svg" />
+    <img src="assets/icons/tailwind-dark.svg" alt="Tailwind CSS" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/sqlite-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/sqlite-light.svg" />
+    <img src="assets/icons/sqlite-dark.svg" alt="SQLite" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/mongodb-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/mongodb-light.svg" />
+    <img src="assets/icons/mongodb-dark.svg" alt="MongoDB" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/cpp-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/cpp-light.svg" />
+    <img src="assets/icons/cpp-dark.svg" alt="C++" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/py-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/py-light.svg" />
+    <img src="assets/icons/py-dark.svg" alt="Python" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/git-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/git-light.svg" />
+    <img src="assets/icons/git-dark.svg" alt="Git" width="48" height="48" />
   </picture>
 </p>
 
