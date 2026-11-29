@@ -1,4 +1,12 @@
-# Basel Kasim
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:7c3aed&height=140&section=header&text=Basel%20Kasim&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Basel Kasim" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=640&lines=Software+Engineer;Backend+development+with+Node.js;Building+applications+end+to+end" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=0969DA&center=true&vCenter=true&width=640&lines=Software+Engineer;Backend+development+with+Node.js;Building+applications+end+to+end" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=0969DA&center=true&vCenter=true&width=640&lines=Software+Engineer;Backend+development+with+Node.js;Building+applications+end+to+end" alt="Software Engineer" />
+  </picture>
+</p>
 
 Software engineer focused on backend development. I build applications end to end: Node.js and Express APIs, a NestJS service behind my portfolio, and the SQL underneath.
 
@@ -30,5 +38,13 @@ Team project: an interactive sales dashboard on Express 5 and SQLite, with amCha
 | [Problem-Solving-cpp](https://github.com/Basel00s/Problem-Solving-cpp) | C++ problem-solving practice: data types, arrays, strings, STL algorithms |
 
 ## Tools I work with
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,nextjs,react,tailwind,sqlite,mongodb,cpp,py,git&perline=13&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,nextjs,react,tailwind,sqlite,mongodb,cpp,py,git&perline=13&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,nextjs,react,tailwind,sqlite,mongodb,cpp,py,git&perline=13" alt="TypeScript, JavaScript, Node.js, Express, NestJS, Next.js, React, Tailwind CSS, SQLite, MongoDB, C++, Python, Git" />
+  </picture>
+</p>
 
 TypeScript · JavaScript · Node.js · Express · NestJS · SQL (T-SQL, SQLite) · MongoDB · React · Next.js · Tailwind CSS · C++ · Python · Git
