@@ -81,14 +81,9 @@ Team project: an interactive sales dashboard on Express 5 and SQLite, with amCha
     <img src="assets/icons/tailwind-dark.svg" alt="Tailwind CSS" width="48" height="48" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/sqlite-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/icons/sqlite-light.svg" />
-    <img src="assets/icons/sqlite-dark.svg" alt="SQLite" width="48" height="48" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/mongodb-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/icons/mongodb-light.svg" />
-    <img src="assets/icons/mongodb-dark.svg" alt="MongoDB" width="48" height="48" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/mssql-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icons/mssql-light.svg" />
+    <img src="assets/icons/mssql-dark.svg" alt="SQL Server" width="48" height="48" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/icons/cpp-dark.svg" />
@@ -107,4 +102,4 @@ Team project: an interactive sales dashboard on Express 5 and SQLite, with amCha
   </picture>
 </p>
 
-TypeScript · JavaScript · Node.js · Express · NestJS · SQL (T-SQL, SQLite) · MongoDB · React · Next.js · Tailwind CSS · C++ · Python · Git
+TypeScript · JavaScript · Node.js · Express · NestJS · SQL Server · React · Next.js · Tailwind CSS · C++ · Python · Git
