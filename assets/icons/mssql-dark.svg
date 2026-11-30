@@ -1,0 +1,7 @@
+  <svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+    
+        <g transform="translate(0, 0)">
+          <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#CC2927" rx="60"/><ellipse cx="128" cy="82" rx="68" ry="24" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M60 82v110c0 13.3 30.4 24 68 24s68-10.7 68-24V82" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M60 129c0 13.3 30.4 24 68 24s68-10.7 68-24" fill="none" stroke="#ffffff" stroke-width="14"/><path d="M60 176c0 13.3 30.4 24 68 24s68-10.7 68-24" fill="none" stroke="#ffffff" stroke-width="14"/></svg>
+        </g>
+        
+  </svg>
